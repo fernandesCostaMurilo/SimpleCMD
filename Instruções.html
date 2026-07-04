@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>Simple_CMD - Manual Oficial</title>
+
+<style>
+
+body{
+    margin:0;
+    background:#0d1117;
+    color:#e6edf3;
+    font-family:Consolas, monospace;
+}
+
+header{
+    background:#161b22;
+    padding:30px;
+    text-align:center;
+    border-bottom:3px solid #00ff88;
+}
+
+header h1{
+    color:#00ff88;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+.card{
+    background:#161b22;
+    margin:20px 0;
+    padding:20px;
+    border-left:6px solid #00ff88;
+    border-radius:10px;
+    box-shadow:0 0 15px rgba(0,255,136,.15);
+}
+
+h2{
+    color:#00ff88;
+}
+
+code{
+    background:#0d1117;
+    padding:3px 6px;
+    border-radius:5px;
+    color:#00ff88;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+table td,table th{
+    border:1px solid #30363d;
+    padding:10px;
+}
+
+table th{
+    background:#21262d;
+}
+
+footer{
+    margin-top:40px;
+    padding:20px;
+    text-align:center;
+    background:#161b22;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Simple_CMD 2.0</h1>
+
+<p>Manual Oficial do Usuário</p>
+
+</header>
+
+<div class="container">
+
+<div class="card">
+
+<h2>Sobre</h2>
+
+<p>
+
+O Simple_CMD é uma ferramenta desenvolvida em Python para reunir diversos comandos úteis do Windows em um único menu simples.
+
+Seu objetivo é facilitar o acesso a ferramentas de sistema, gerenciamento de arquivos e comandos de rede.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Menu Principal</h2>
+
+<table>
+
+<tr>
+
+<th>Opção</th>
+
+<th>Descrição</th>
+
+</tr>
+
+<tr>
+
+<td>1</td>
+
+<td>Gerenciador de Arquivos</td>
+
+</tr>
+
+<tr>
+
+<td>2</td>
+
+<td>Papagaio (Parrot.live)</td>
+
+</tr>
+
+<tr>
+
+<td>3</td>
+
+<td>Clima</td>
+
+</tr>
+
+<tr>
+
+<td>4</td>
+
+<td>SystemInfo</td>
+
+</tr>
+
+<tr>
+
+<td>5</td>
+
+<td>Limpar Tela</td>
+
+</tr>
+
+<tr>
+
+<td>6</td>
+
+<td>Efeito Matrix</td>
+
+</tr>
+
+<tr>
+
+<td>7</td>
+
+<td>Ferramentas de Rede</td>
+
+</tr>
+
+<tr>
+
+<td>10</td>
+
+<td>Manual de Ajuda</td>
+
+</tr>
+
+</table>
+
+</div>
+
+<div class="card">
+
+<h2>1 - Gerenciador de Arquivos</h2>
+
+<p>Permite manipular arquivos e pastas diretamente pelo terminal.</p>
+
+<ul>
+
+<li><b>Entrar em uma pasta</b> → altera o diretório atual.</li>
+
+<li><b>Listar arquivos</b> → mostra todos os arquivos da pasta.</li>
+
+<li><b>Criar arquivo</b> → cria um arquivo vazio.</li>
+
+<li><b>Abrir arquivo</b> → exibe seu conteúdo.</li>
+
+<li><b>Excluir arquivo</b> → remove um arquivo.</li>
+
+<li><b>Criar pasta</b> → cria um novo diretório.</li>
+
+<li><b>Where</b> → localiza programas instalados.</li>
+
+<li><b>Find</b> → procura palavras em arquivos.</li>
+
+<li><b>FindStr</b> → pesquisa texto avançada.</li>
+
+<li><b>Sort</b> → ordena linhas de um arquivo.</li>
+
+<li><b>Clip</b> → copia a saída de comandos.</li>
+
+<li><b>More</b> → lê arquivos página por página.</li>
+
+<li><b>Assoc</b> → mostra associações de extensões.</li>
+
+<li><b>Ftype</b> → mostra tipos de arquivos.</li>
+
+<li><b>Subst</b> → cria uma unidade virtual.</li>
+
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>2 - Papagaio</h2>
+
+<p>
+
+Executa o comando:
+
+</p>
+
+<code>curl parrot.live</code>
+
+<p>
+
+Mostra uma animação divertida de um papagaio diretamente no terminal.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>3 - Clima</h2>
+
+<code>curl wttr.in</code>
+
+<p>
+
+Mostra a previsão do tempo utilizando o serviço wttr.in.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>4 - SystemInfo</h2>
+
+<code>systeminfo</code>
+
+<p>
+
+Exibe informações completas do computador.
+
+</p>
+
+<ul>
+
+<li>Sistema Operacional</li>
+
+<li>Memória RAM</li>
+
+<li>Processador</li>
+
+<li>BIOS</li>
+
+<li>Atualizações</li>
+
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>5 - Limpar Tela</h2>
+
+<code>cls</code>
+
+<p>
+
+Limpa completamente o terminal.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>6 - Efeito Matrix</h2>
+
+<p>
+
+Ativa a cor verde do terminal e exibe uma árvore de diretórios para criar um efeito semelhante ao filme Matrix.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>7 - Ferramentas de Rede</h2>
+
+<table>
+
+<tr>
+
+<th>Ferramenta</th>
+
+<th>Função</th>
+
+</tr>
+
+<tr><td>Ping</td><td>Testa conexão.</td></tr>
+
+<tr><td>Ipconfig</td><td>Mostra configuração da rede.</td></tr>
+
+<tr><td>Ipconfig /all</td><td>Informações completas.</td></tr>
+
+<tr><td>FlushDNS</td><td>Limpa cache DNS.</td></tr>
+
+<tr><td>Release</td><td>Libera IP.</td></tr>
+
+<tr><td>Renew</td><td>Renova IP.</td></tr>
+
+<tr><td>Tracert</td><td>Mostra rota até um servidor.</td></tr>
+
+<tr><td>Pathping</td><td>Diagnóstico detalhado da rede.</td></tr>
+
+<tr><td>Netstat</td><td>Conexões abertas.</td></tr>
+
+<tr><td>ARP</td><td>Tabela ARP.</td></tr>
+
+<tr><td>NSLookup</td><td>Consulta DNS.</td></tr>
+
+<tr><td>Hostname</td><td>Nome do computador.</td></tr>
+
+<tr><td>Route</td><td>Tabela de rotas.</td></tr>
+
+<tr><td>Getmac</td><td>Endereço MAC.</td></tr>
+
+<tr><td>Nbtstat</td><td>Informações NetBIOS.</td></tr>
+
+<tr><td>Telnet</td><td>Conecta em portas remotas.</td></tr>
+
+<tr><td>FTP</td><td>Cliente FTP.</td></tr>
+
+<tr><td>Curl</td><td>Requisições HTTP.</td></tr>
+
+<tr><td>SSH</td><td>Acesso remoto seguro.</td></tr>
+
+</table>
+
+</div>
+
+<div class="card">
+
+<h2>Dicas</h2>
+
+<ul>
+
+<li>Execute o programa como administrador para acessar todos os comandos do Windows.</li>
+
+<li>Tenha conexão com a Internet para utilizar Clima, Papagaio e Curl.</li>
+
+<li>Leia atentamente antes de excluir arquivos.</li>
+
+<li>Utilize Ping e Tracert para diagnosticar problemas de rede.</li>
+
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>Versão</h2>
+
+<p>
+
+Simple_CMD 2.0
+
+<br>
+
+Desenvolvido por Murilo Fernandes
+
+<br>
+
+Python • HTML • CSS
+
+</p>
+
+</div>
+
+</div>
+
+<footer>
+
+Simple_CMD © 2026
+
+</footer>
+
+</body>
+</html>
